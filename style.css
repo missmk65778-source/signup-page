@@ -1,0 +1,283 @@
+
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: #ffffff;
+    width: 350px;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.281);
+}
+
+/* Heading */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input boxes */
+.container input {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+/* .container input:focus {
+    /* border-color: #007bff; */
+    /* outline: none;
+    box-shadow: 0px 0px 5px rgba(0, 123, 255, 0.4);
+} */ 
+
+/* Signup button */
+.container button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+.container button:hover {
+    background: #0056b3;
+}
+
+/* Bottom text */
+.container p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.container a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.container a:hover {
+    text-decoration: underline;
+}
+
+
+/*=============================================================================================================================================================
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+
+
+.contener2 {
+     background: #ffffff;
+  width: 350px;
+   padding: 30px;
+    border-radius: 12px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+   text-align: center;
+}
+
+.contener2 h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #333;
+  letter-spacing: 1px;
+}
+
+#loginform input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#loginform button {
+  width: 100%;
+  padding: 12px;
+  background: #4a90e2;
+  color: white;
+  font-size: 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+#loginform button:hover {
+  background: #3b7ac7;
+}
+
+.contener2 p {
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+
+
+.contener2 a:hover {
+  text-decoration: underline;
+}
+
+/*==================================================================================
+
+
+/* index.html*/
+
+
+nav {
+  width: 100%;
+  padding: 15px 20px;
+  background: #4a90e2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+nav h1 {
+  color: #fff;
+  font-size: 22px;
+}
+
+#Logoutbtn {
+  padding: 10px 20px;
+  border: none;
+  background: #fff;
+  color: #4a90e2;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#Logoutbtn:hover {
+  background: #e8e8e8;
+}
+
+.task-wrapper {
+  display: flex;
+  margin-top: 70px;
+  height: calc(100vh - 70px);
+}
+
+.pending-section {
+  width: 80%;
+  background: #ffcccc;
+  padding: 20px;
+  border-right: 2px solid #ccc;
+  display: flex;
+
+}
+
+.pending-section h2 {
+  color: #cc0000;
+  text-align: center;
+  /* margin-bottom: 15px; */
+}
+
+.completed-section {
+  width: 880px;
+  background: #ccffcc;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.completed-section h2 {
+  color: #009933;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.addTaskBtn {
+    position: fixed;
+   bottom: 25px;
+   right: 25px;
+   background: #4a90e2;
+  color: #fff;
+  font-size: 20px;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 50px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+}
+
+.addTaskBtn:hover {
+
+  background: #3a78c7;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
